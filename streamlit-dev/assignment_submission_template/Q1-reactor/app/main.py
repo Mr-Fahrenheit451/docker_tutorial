@@ -22,15 +22,15 @@ for reading in readings:
 runs.sort(key=int)
 
 
-st.header("TODO: state your visualisation question here")
-st.write("TODO: a sentence or two of context, if it helps.")
+st.header("How does temperature vary with respect to pressure across runs?")
+st.write("This dashboard will investigate the relationship between temperature and pressure in a reactor dataset. Use the filters on the sidebar to select specific runs and adjust the temperature range to visualize how these variables interact.")
 
 
 # 1. The sidebar. Two widgets of different types, and both must change what
 #    the page shows.
 st.sidebar.title("Filters")
 # TODO: for example a selectbox of runs and a slider on temperature
-# run = st.sidebar.selectbox("Run", runs)
+run = st.sidebar.selectbox("Run", runs)
 
 
 # Keep the rows that match the sidebar.
